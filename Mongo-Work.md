@@ -2,7 +2,7 @@
 * https://github.com/franknaw/clojure-mongo-examples/wiki/Mongo-SSL-Work
 
 ### Mongo Syslog Work
-* https://github.com/edgesource/a2t-clj/wiki/Mongo-SysLog-Work
+* https://github.com/franknaw/clojure-mongo-examples/wiki/Mongo-SysLog-Work
 
 ### Mongo helper scripts
 * https://github.com/edgesource/a2t-clj/wiki/bash_scripts_4mongo
