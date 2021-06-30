@@ -1,5 +1,5 @@
 ### Mongo SSL Work
-* https://github.com/edgesource/a2t-clj/wiki/Mongo-SSL-Work
+* https://github.com/franknaw/clojure-mongo-examples/wiki/Mongo-SSL-Work
 
 ### Mongo Syslog Work
 * https://github.com/edgesource/a2t-clj/wiki/Mongo-SysLog-Work
