@@ -1,6 +1,6 @@
 ## Penetration Testing Findings and Mitigation
 The [OWASP ZAP](https://owasp.org/www-project-zap/) scanner was used to test the A2T website for known vulnerabilities. 
-[Initial Scan Report](https://github.com/edgesource/a2t-clj/files/5318436/aicig-net-scan.zip), [Mitigation Scan Report](https://github.com/edgesource/a2t-clj/files/5408460/aicig-scan-8.zip).
+[Initial Scan Report](https://github.com/franknaw/clojure-mongo-examples/blob/master/files/aicig-net-scan.zip), [Mitigation Scan Report](https://github.com/franknaw/clojure-mongo-examples/blob/master/files/aicig-scan-8.zip).
 
 ### Set X-Frame-Options response header to prevent clickjacking attack.
 * Edit conf/web.xml and add the following.
