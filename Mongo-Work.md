@@ -5,7 +5,7 @@
 * https://github.com/franknaw/clojure-mongo-examples/wiki/Mongo-SysLog-Work
 
 ### Mongo helper scripts
-* https://github.com/edgesource/a2t-clj/wiki/bash_scripts_4mongo
+* https://github.com/franknaw/clojure-mongo-examples/wiki/Mongo-Helper-Bash-Commands
 
 ***
 
