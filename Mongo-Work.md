@@ -41,7 +41,7 @@
 ***
 ### Architecture
 #### Existing stack
-![Existing Stack](https://github.com/edgesource/a2t-clj/blob/master/resources/a2t-stack.png)
+![Existing Stack](https://github.com/franknaw/clojure-mongo-examples/blob/master/resources/a2t-stack.png)
 
 
 #### Proposed stack (Step 1)
@@ -58,16 +58,16 @@ The following procedure will outline the steps needed for this task with minimal
 * Update the config DB and change the production nodes to point to the new instances on Archive servers.
    
 
-![Proposed stack (Step 1)](https://github.com/edgesource/a2t-clj/blob/master/resources/a2t-stack-new-step1.png)
+![Proposed stack (Step 1)](https://github.com/franknaw/clojure-mongo-examples/blob/master/resources/a2t-stack-new-step1.png)
 
 
 #### Proposed PG stack (Step 2)
-![Proposed stack (Step 2)](https://github.com/edgesource/a2t-clj/blob/master/resources/a2t-stack-new-step2.png)
+![Proposed stack (Step 2)](https://github.com/franknaw/clojure-mongo-examples/blob/master/resources/a2t-stack-new-step2.png)
 
 
 
 #### Proposed PG stack (Step 3)
-![Proposed stack (Step 3)](https://github.com/edgesource/a2t-clj/blob/master/resources/a2t-stack-new-step3.png)
+![Proposed stack (Step 3)](https://github.com/franknaw/clojure-mongo-examples/blob/master/resources/a2t-stack-new-step3.png)
 
 ***
 ### Cluster work
