@@ -82,7 +82,7 @@ From Site: iase.disa.mil/pki-pke/  Left-side-bar: Tools
 * Obtaining a PKI Certificate for a DoD Server  
    URI: powhatan.iiie.disa.mil/pki-pke/landing_pages/downloads/unclass-fouo-rg_obtaining_pkicert_dodserver.pdf
 
-## From April 2017:
+## Notes From April 2017:
 ## Overview
 Subsequent to prior efforts below from 2015, the following steps to install latest certs for Tomcat on CDC:
 
@@ -101,7 +101,7 @@ The following steps are for creating a java keystore for tomcat. Once complete, 
     keytool -importcert -keystore [path to jks file from step 3] -file [path to intermediate cert file] -alias [provide an alias]
     keytool -importcert -keystore [path to jks file from step 3] -file [path to root cert file] -alias [provide an alias]
 
-## From December 2015:
+## Notes From December 2015:
 ## Overview
 
 This page is a short guide to creating new certificates and a keystore for the project. A bash script has been created that will create a certificate authority, client certificates, and a keystore.
